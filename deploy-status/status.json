@@ -1,0 +1,15 @@
+{
+  "result": "deployed",
+  "branch": "data-2026-12-02",
+  "commit": "186e1b485b294bf28eb797b5be2fc009940db1f0",
+  "finishedAt": "2026-12-02T15:03:06.197Z",
+  "project": "speranza-atlas",
+  "missingSettings": null,
+  "deploymentUrl": "https://data-2026-12-02-speranza-atlas.rfalvine.workers.dev",
+  "steps": {
+    "build": "success",
+    "dataCheck": "success",
+    "deploy": "success"
+  },
+  "runUrl": "https://github.com/rossalv/speranza-quest-atlas/actions/runs/46909745102"
+}
